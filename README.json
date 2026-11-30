@@ -53,7 +53,7 @@
                     "open_issues": 25,
                     "owner": "olafhartong",
                     "repo": "sysmon-modular",
-                    "stars": 3205,
+                    "stars": 3206,
                     "topics": [
                       "dfir",
                       "mitre-attack",
@@ -96,10 +96,10 @@
                 "language": "Python",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-22T11:42:33Z",
-                "open_issues": 185,
+                "open_issues": 186,
                 "owner": "volatilityfoundation",
                 "repo": "volatility3",
-                "stars": 4639,
+                "stars": 4642,
                 "topics": [
                   "digital-investigation",
                   "forensics",
@@ -127,10 +127,10 @@
                 "language": "Go",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-27T05:49:14Z",
-                "open_issues": 67,
+                "open_issues": 69,
                 "owner": "Velocidex",
                 "repo": "velociraptor",
-                "stars": 4529,
+                "stars": 4535,
                 "topics": [
                   "digital-forensics",
                   "endpoint-discovery",
@@ -155,11 +155,11 @@
                 "id": 395658506,
                 "language": "Rust",
                 "license": "GPL-3.0",
-                "last_commit": "2026-11-15T13:59:27Z",
+                "last_commit": "2026-11-29T13:13:03Z",
                 "open_issues": 4,
                 "owner": "WithSecureOpenSource",
                 "repo": "chainsaw",
-                "stars": 3741,
+                "stars": 3745,
                 "topics": [
                   "attack",
                   "blueteam",
@@ -198,10 +198,10 @@
                 "language": "Python",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-28T02:07:21Z",
-                "open_issues": 403,
+                "open_issues": 402,
                 "owner": "SigmaHQ",
                 "repo": "sigma",
-                "stars": 11606,
+                "stars": 11610,
                 "topics": [
                   "elasticsearch",
                   "ids",
@@ -232,7 +232,7 @@
                 "open_issues": 167,
                 "owner": "VirusTotal",
                 "repo": "yara",
-                "stars": 10072,
+                "stars": 10079,
                 "topics": []
               },
               "first_seen": "2026-08-28T13:24:27.631Z"
@@ -312,10 +312,10 @@
                     "language": "C",
                     "license": "MIT",
                     "last_commit": "2026-11-23T11:28:13Z",
-                    "open_issues": 46,
+                    "open_issues": 48,
                     "owner": "redcanaryco",
                     "repo": "atomic-red-team",
-                    "stars": 12939,
+                    "stars": 12941,
                     "topics": [
                       "mitre",
                       "mitre-attack"
@@ -343,10 +343,10 @@
                     "language": "Python",
                     "license": "NOASSERTION",
                     "last_commit": "2026-11-28T02:07:21Z",
-                    "open_issues": 403,
+                    "open_issues": 402,
                     "owner": "SigmaHQ",
                     "repo": "sigma",
-                    "stars": 11606,
+                    "stars": 11610,
                     "topics": [
                       "elasticsearch",
                       "ids",
@@ -389,10 +389,10 @@
                 "language": "Python",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-28T02:07:21Z",
-                "open_issues": 403,
+                "open_issues": 402,
                 "owner": "SigmaHQ",
                 "repo": "sigma",
-                "stars": 11606,
+                "stars": 11610,
                 "topics": [
                   "elasticsearch",
                   "ids",
@@ -453,7 +453,7 @@
                 "open_issues": 94,
                 "owner": "fabacab",
                 "repo": "awesome-cybersecurity-blueteam",
-                "stars": 5685,
+                "stars": 5687,
                 "topics": [
                   "awesome-list",
                   "blue-team",
@@ -539,7 +539,7 @@
                 "open_issues": 4,
                 "owner": "A-poc",
                 "repo": "BlueTeam-Tools",
-                "stars": 4990,
+                "stars": 5008,
                 "topics": [
                   "blue-team",
                   "blueteam",
@@ -600,10 +600,10 @@
                 "language": "C",
                 "license": "MIT",
                 "last_commit": "2026-11-23T11:28:13Z",
-                "open_issues": 46,
+                "open_issues": 48,
                 "owner": "redcanaryco",
                 "repo": "atomic-red-team",
-                "stars": 12939,
+                "stars": 12941,
                 "topics": [
                   "mitre",
                   "mitre-attack"
@@ -642,7 +642,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T09:30:41.598Z",
+    "last_updated": "2026-11-30T10:40:37.890Z",
     "original_repository_info": {
       "archived": false,
       "description": "The most comprehensive, step-by-step roadmap for breaking into defensive cybersecurity. From absolute zero to your first Blue Team role. Every skill, tool, certification, and resource you need. No experience required.",
