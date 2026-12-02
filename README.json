@@ -23,7 +23,7 @@
                     "open_issues": 81,
                     "owner": "SwiftOnSecurity",
                     "repo": "sysmon-config",
-                    "stars": 5747,
+                    "stars": 5748,
                     "topics": [
                       "logging",
                       "monitoring",
@@ -99,7 +99,7 @@
                 "open_issues": 186,
                 "owner": "volatilityfoundation",
                 "repo": "volatility3",
-                "stars": 4643,
+                "stars": 4652,
                 "topics": [
                   "digital-investigation",
                   "forensics",
@@ -126,11 +126,11 @@
                 "id": 126576769,
                 "language": "Go",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-27T05:49:14Z",
-                "open_issues": 71,
+                "last_commit": "2026-12-02T14:17:35Z",
+                "open_issues": 69,
                 "owner": "Velocidex",
                 "repo": "velociraptor",
-                "stars": 4535,
+                "stars": 4536,
                 "topics": [
                   "digital-forensics",
                   "endpoint-discovery",
@@ -159,7 +159,7 @@
                 "open_issues": 4,
                 "owner": "WithSecureOpenSource",
                 "repo": "chainsaw",
-                "stars": 3745,
+                "stars": 3746,
                 "topics": [
                   "attack",
                   "blueteam",
@@ -197,11 +197,11 @@
                 "id": 77276660,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-12-01T12:04:52Z",
-                "open_issues": 414,
+                "last_commit": "2026-12-02T15:12:27Z",
+                "open_issues": 410,
                 "owner": "SigmaHQ",
                 "repo": "sigma",
-                "stars": 11623,
+                "stars": 11626,
                 "topics": [
                   "elasticsearch",
                   "ids",
@@ -229,10 +229,10 @@
                 "language": "C",
                 "license": "BSD-3-Clause",
                 "last_commit": "2026-11-24T16:18:04Z",
-                "open_issues": 167,
+                "open_issues": 168,
                 "owner": "VirusTotal",
                 "repo": "yara",
-                "stars": 10079,
+                "stars": 10083,
                 "topics": []
               },
               "first_seen": "2026-08-28T13:24:27.631Z"
@@ -260,7 +260,7 @@
                 "open_issues": 500,
                 "owner": "Shuffle",
                 "repo": "Shuffle",
-                "stars": 2498,
+                "stars": 2500,
                 "topics": [
                   "automation",
                   "cybersecurity",
@@ -312,10 +312,10 @@
                     "language": "C",
                     "license": "MIT",
                     "last_commit": "2026-11-30T11:27:18Z",
-                    "open_issues": 49,
+                    "open_issues": 47,
                     "owner": "redcanaryco",
                     "repo": "atomic-red-team",
-                    "stars": 12956,
+                    "stars": 12960,
                     "topics": [
                       "mitre",
                       "mitre-attack"
@@ -342,11 +342,11 @@
                     "id": 77276660,
                     "language": "Python",
                     "license": "NOASSERTION",
-                    "last_commit": "2026-12-01T12:04:52Z",
-                    "open_issues": 414,
+                    "last_commit": "2026-12-02T15:12:27Z",
+                    "open_issues": 410,
                     "owner": "SigmaHQ",
                     "repo": "sigma",
-                    "stars": 11623,
+                    "stars": 11626,
                     "topics": [
                       "elasticsearch",
                       "ids",
@@ -388,11 +388,11 @@
                 "id": 77276660,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-12-01T12:04:52Z",
-                "open_issues": 414,
+                "last_commit": "2026-12-02T15:12:27Z",
+                "open_issues": 410,
                 "owner": "SigmaHQ",
                 "repo": "sigma",
-                "stars": 11623,
+                "stars": 11626,
                 "topics": [
                   "elasticsearch",
                   "ids",
@@ -423,7 +423,7 @@
                 "open_issues": 5,
                 "owner": "sbousseaden",
                 "repo": "EVTX-ATTACK-SAMPLES",
-                "stars": 2658,
+                "stars": 2661,
                 "topics": [
                   "dataset",
                   "detection-engineering",
@@ -539,7 +539,7 @@
                 "open_issues": 4,
                 "owner": "A-poc",
                 "repo": "BlueTeam-Tools",
-                "stars": 5040,
+                "stars": 5081,
                 "topics": [
                   "blue-team",
                   "blueteam",
@@ -573,7 +573,7 @@
                 "open_issues": 81,
                 "owner": "SwiftOnSecurity",
                 "repo": "sysmon-config",
-                "stars": 5747,
+                "stars": 5748,
                 "topics": [
                   "logging",
                   "monitoring",
@@ -600,10 +600,10 @@
                 "language": "C",
                 "license": "MIT",
                 "last_commit": "2026-11-30T11:27:18Z",
-                "open_issues": 49,
+                "open_issues": 47,
                 "owner": "redcanaryco",
                 "repo": "atomic-red-team",
-                "stars": 12956,
+                "stars": 12960,
                 "topics": [
                   "mitre",
                   "mitre-attack"
@@ -642,7 +642,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T18:08:02.978Z",
+    "last_updated": "2026-12-02T23:24:58.177Z",
     "original_repository_info": {
       "archived": false,
       "description": "The most comprehensive, step-by-step roadmap for breaking into defensive cybersecurity. From absolute zero to your first Blue Team role. Every skill, tool, certification, and resource you need. No experience required.",
